@@ -1,0 +1,2 @@
+- Use samenet for Podman internal PostgreSQL access
+  (gh#uyuni-project/uyuni#12423)

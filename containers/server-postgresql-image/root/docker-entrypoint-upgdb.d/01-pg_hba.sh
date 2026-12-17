@@ -18,7 +18,8 @@ if [ -f "$NAMESPACE_FILE" ] ; then
     EXTERNAL_RULES=""
 else
     # podman
-    INTERNAL_ACCESS="uyuni-server uyuni-server-attestation-0 uyuni-server-attestation-1 uyuni-server-attestation-2 uyuni-server-attestation-3"
+    # Avoid reverse DNS lookups on dual-stack/Podman networks by matching connected bridge subnets.
+    INTERNAL_ACCESS="samenet"
     EXTERNAL_RULES=""
 fi
 
